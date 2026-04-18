@@ -1,0 +1,9 @@
+.content {
+  padding: 7px 12px;
+  background-color: #0a0057;
+  color: #fff;
+
+  position: absolute;
+  bottom: -50px;
+  right: -47px;
+}
